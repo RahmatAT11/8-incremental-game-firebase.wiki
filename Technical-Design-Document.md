@@ -56,6 +56,8 @@ Game ini akan dibuat dengan menggunakan Unity2D game engine. Game membutuhkan an
 * Platform: Android Mobile
 * Programming Language: C#
 
+***
+
 # Technical Feature
 
 ## Men-tap gambar coin untuk mendapatkan coin
@@ -106,12 +108,14 @@ Membuat script yang menyimpan data pemain dan membuat script mengatur data pemai
 
 Script yang berbeda untuk menyimpan data dan mengatur data, dan membuat mereka dapat diakses oleh semua script.
 
+***
+
 # Technical Design
 
 ## Class Diagram
 
-![Class Diagram Image](https://drive.google.com/file/d/1TJlFPTjWL-TpU0Ms0QScmR0HaIiAYcld/view?usp=sharing)
+https://drive.google.com/file/d/1TJlFPTjWL-TpU0Ms0QScmR0HaIiAYcld/view?usp=sharing
 
 ## Activity Diagram
 
-![Activity Diagram](https://drive.google.com/file/d/1zkaiCIURiZotM71djFbWLDGzdM2OjYQf/view?usp=sharing)
+https://drive.google.com/file/d/1zkaiCIURiZotM71djFbWLDGzdM2OjYQf/view?usp=sharing
